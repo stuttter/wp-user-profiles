@@ -13,7 +13,7 @@
 	},
 	"devDependencies": {
 		"lightningcss-cli": "1.33.0",
-		"rtlcss": "4.3.0"
+		"rtlcss": "4.4.0"
 	},
 	"scripts": {
 		"build": "npm run build:rtl && npm run build:min",
