@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## 2.7.5 (2026-12-04)
+
+* Declare compatibility with WordPress 7.2.
+
 ## 2.7.4 (2026-10-02)
 
 * Require the network site-management capability before changing a user's
