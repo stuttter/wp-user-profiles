@@ -9,7 +9,7 @@ Tags:              user, profile, edit, metabox
 Requires PHP:      7.4
 Requires at least: 6.4
 Tested up to:      7.2
-Stable tag:        2.7.4
+Stable tag:        2.7.5
 
 A sophisticated way to edit users in WordPress.
 
@@ -85,6 +85,9 @@ The classic layout remains the default unless the site owner enables this filter
 * Development: https://github.com/stuttter/wp-user-profiles/discussions
 
 == Changelog ==
+
+= [2.7.5] - 2026-12-04 =
+* Declare compatibility with WordPress 7.2.
 
 = [2.7.4] - 2026-10-02 =
 * Require network site-management permission to change Multisite membership or roles from a user profile
