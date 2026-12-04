@@ -8,7 +8,7 @@ Contributors:      johnjamesjacoby, baden03
 Tags:              user, profile, edit, metabox
 Requires PHP:      7.4
 Requires at least: 6.4
-Tested up to:      7.1
+Tested up to:      7.2
 Stable tag:        2.7.4
 
 A sophisticated way to edit users in WordPress.
